@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pineda Labs</title>
+<meta name="description" content="Pineda Labs is an LLC incorporated in Delaware. Model fine-tuning, inference optimization, AI services, and compute deployments for corporations.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0d10'/><text x='16' y='22' font-family='Helvetica,Arial' font-size='16' font-weight='700' fill='%23fff' text-anchor='middle'>PL</text></svg>">
+<style>
+  :root { --bg:#0b0d10; --fg:#e8eaed; --muted:#9aa0a6; --accent:#7cc4ff; --line:#1f2329; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Helvetica,Arial,sans-serif; line-height:1.6; display:flex; flex-direction:column; }
+  main { flex:1; display:flex; align-items:center; justify-content:center; padding:48px 24px; }
+  .wrap { max-width:720px; width:100%; }
+  .mark { display:inline-flex; align-items:center; gap:12px; margin-bottom:40px; }
+  .logo { width:40px; height:40px; border-radius:9px; background:var(--fg); color:var(--bg); display:flex; align-items:center; justify-content:center; font-weight:800; letter-spacing:-0.5px; }
+  .name { font-weight:700; font-size:20px; letter-spacing:-0.3px; }
+  h1 { font-size:clamp(28px,5vw,44px); line-height:1.15; letter-spacing:-1px; font-weight:700; margin-bottom:24px; }
+  p.lead { color:var(--muted); font-size:18px; margin-bottom:40px; }
+  ul.services { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:48px; }
+  ul.services li { border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-size:15px; }
+  .contact { display:flex; flex-wrap:wrap; gap:12px 28px; border-top:1px solid var(--line); padding-top:28px; font-size:16px; }
+  .contact span { color:var(--muted); margin-right:8px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  footer { padding:24px; text-align:center; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <div class="mark"><div class="logo">PL</div><div class="name">Pineda Labs</div></div>
+    <h1>AI engineering and compute for the enterprise.</h1>
+    <p class="lead">Pineda Labs is an LLC incorporated in Delaware. We do model fine-tuning, inference optimization, and provide AI services, and we plan and execute compute deployments for corporations.</p>
+    <ul class="services">
+      <li>Model fine-tuning</li>
+      <li>Inference optimization</li>
+      <li>AI services</li>
+      <li>Compute deployment planning &amp; execution</li>
+    </ul>
+    <div class="contact">
+      <div><span>Contact</span><a href="mailto:stefano@pinedalabs.org">stefano@pinedalabs.org</a></div>
+      <div><span>X</span><a href="https://x.com/stefanopineda" target="_blank" rel="noopener">@stefanopineda</a></div>
+    </div>
+  </div>
+</main>
+<footer>&copy; <span id="y">2026</span> Pineda Labs LLC</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
