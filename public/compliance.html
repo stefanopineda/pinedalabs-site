@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compliance &amp; End-Use Policy — Pineda Labs</title>
+<meta name="description" content="Customer verification, export compliance, and end-use policy for Pineda Labs compute.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0d10'/><text x='16' y='22' font-family='Helvetica,Arial' font-size='16' font-weight='700' fill='%23fff' text-anchor='middle'>PL</text></svg>">
+<style>
+  :root { --bg:#0b0d10; --fg:#e8eaed; --muted:#9aa0a6; --accent:#7cc4ff; --line:#1f2329; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Helvetica,Arial,sans-serif; line-height:1.6; display:flex; flex-direction:column; }
+  main { flex:1; display:flex; align-items:flex-start; justify-content:center; padding:64px 24px 48px; }
+  .wrap { max-width:720px; width:100%; }
+  a.mark { color:inherit; text-decoration:none; }
+  a.mark:hover { text-decoration:none; }
+  .mark { display:inline-flex; align-items:center; gap:12px; margin-bottom:40px; }
+  .logo { width:40px; height:40px; border-radius:9px; background:var(--fg); color:var(--bg); display:flex; align-items:center; justify-content:center; font-weight:800; letter-spacing:-0.5px; }
+  .name { font-weight:700; font-size:20px; letter-spacing:-0.3px; }
+  h1 { font-size:clamp(28px,5vw,44px); line-height:1.15; letter-spacing:-1px; font-weight:700; margin-bottom:8px; }
+  h2 { font-size:18px; font-weight:600; letter-spacing:-0.2px; margin:36px 0 12px; }
+  p { font-size:16px; margin-bottom:16px; }
+  ul.rules { list-style:none; margin-bottom:8px; }
+  ul.rules li { border-top:1px solid var(--line); padding:14px 0; font-size:16px; }
+  ul.rules li:last-child { border-bottom:1px solid var(--line); }
+  .contact { display:flex; flex-wrap:wrap; gap:12px 28px; border-top:1px solid var(--line); padding-top:28px; margin-top:36px; font-size:16px; }
+  .contact span { color:var(--muted); margin-right:8px; }
+  .updated { color:var(--muted); font-size:14px; margin-top:28px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  footer { padding:24px; text-align:center; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <a class="mark" href="/"><div class="logo">PL</div><div class="name">Pineda Labs</div></a>
+    <h1>Compliance &amp; End-Use Policy</h1>
+
+    <h2>Customer verification and export compliance</h2>
+    <p>Pineda Labs provides compute under direct contracts. We verify each customer's legal entity, headquarters, beneficial owners (25%+), and signatory, and screen them against the U.S. Consolidated Screening List. We decline customers headquartered in or controlled from Country Group D:5 or Macau, and customers located in U.S.-embargoed destinations. Customers sign end-use and no-resale certifications. We re-screen customers monthly and retain records for five years.</p>
+
+    <h2>Prohibited uses</h2>
+    <ul class="rules">
+      <li>No resale or sublicensing of access without written approval.</li>
+      <li>No use for weapons of mass destruction, military end uses or end users restricted under the U.S. EAR.</li>
+      <li>No access by sanctioned or restricted parties.</li>
+    </ul>
+
+    <div class="contact">
+      <div><span>Compliance questions</span><a href="mailto:stefano@pinedalabs.org">stefano@pinedalabs.org</a></div>
+    </div>
+    <p class="updated">Last updated: December 1, 2026.</p>
+  </div>
+</main>
+<footer><a href="/compliance" aria-current="page">Compliance</a> · &copy; <span id="y">2026</span> Pineda Labs LLC</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
