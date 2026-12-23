@@ -17,7 +17,10 @@
   .logo { width:40px; height:40px; border-radius:9px; background:var(--fg); color:var(--bg); display:flex; align-items:center; justify-content:center; font-weight:800; letter-spacing:-0.5px; }
   .name { font-weight:700; font-size:20px; letter-spacing:-0.3px; }
   h1 { font-size:clamp(28px,5vw,44px); line-height:1.15; letter-spacing:-1px; font-weight:700; margin-bottom:24px; }
-  p.lead { color:var(--muted); font-size:18px; margin-bottom:40px; }
+  p.lead { color:var(--muted); font-size:18px; margin-bottom:28px; }
+  a.cta { display:inline-flex; align-items:center; justify-content:center; background:var(--fg); color:var(--bg); font-weight:700; font-size:15px; letter-spacing:-0.1px; padding:12px 18px; border-radius:10px; text-decoration:none; margin:0 0 40px; }
+  a.cta:hover { text-decoration:none; }
+  a.cta:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
   ul.services { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:48px; }
   ul.services li { border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-size:15px; }
   .contact { display:flex; flex-wrap:wrap; gap:12px 28px; border-top:1px solid var(--line); padding-top:28px; font-size:16px; }
@@ -33,6 +36,7 @@
     <div class="mark"><div class="logo">PL</div><div class="name">Pineda Labs</div></div>
     <h1>AI engineering and compute for the enterprise.</h1>
     <p class="lead">Pineda Labs is an LLC incorporated in Delaware. We do model fine-tuning, inference optimization, and provide AI services, and we plan and execute compute deployments for corporations.</p>
+    <a class="cta" href="/pentest">Pentest your web app</a>
     <ul class="services">
       <li>Model fine-tuning</li>
       <li>Inference optimization</li>
