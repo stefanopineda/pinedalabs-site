@@ -1,1 +1,7 @@
-{ "outputDirectory": "public", "cleanUrls": true }
+{
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/api/desk/:path*", "destination": "/api/desk-proxy?rest=:path*" }
+  ]
+}
